@@ -1,6 +1,6 @@
 {
   "name": "gulp-less",
-  "version": "4.0.1-lineaje-03",
+  "version": "4.0.1-lineaje-04",
   "description": "Less for Gulp",
   "main": "index.js",
   "scripts": {
